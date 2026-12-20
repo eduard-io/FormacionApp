@@ -15,11 +15,11 @@
       "kind": "folder",
       "path": "FormaciónApp",
       "target-membership": [
-        "FormaciónApp",
+        "FormacionApp",
       ],
       "membership-exceptions": [
         {
-          "target": "FormaciónApp",
+          "target": "FormacionApp",
           "exclusions": [
             "Info.plist",
           ],
@@ -29,15 +29,15 @@
       "kind": "group",
       "name": "Products",
       "children": [
-        { "path": "<PRODUCTS>/FormaciónApp.app", "id": "230ACEAB30D879BF0083AC9F", "type": "wrapper.application", "index": false },
+        { "path": "<PRODUCTS>/FormacionApp.app", "id": "230ACEAB30D879BF0083AC9F", "type": "wrapper.application", "index": false },
       ],
     },
   ],
   "targets": [
     {
-      "name": "FormaciónApp",
+      "name": "FormacionApp",
       "id": "230ACEAA30D879BF0083AC9F",
-      "product": "Products/FormaciónApp.app",
+      "product": "Products/FormacionApp.app",
       "product-type": "application",
       "build-phases": [
         "compile-sources",
