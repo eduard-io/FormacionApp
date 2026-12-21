@@ -9,7 +9,7 @@ import UIKit
 
 class CoursesViewController: UIViewController {
 
-    private var courses: [CourseModel] = []
+    private let courses: [CourseModel] = Data.getCourses();
     
     @IBOutlet weak var tableView: UITableView!
     
@@ -17,7 +17,6 @@ class CoursesViewController: UIViewController {
         super.viewDidLoad()
         
         // Do any additional setup after loading the view.
-        courses = Data.getCourses()
         
         // Set ourselves as UITableViewDataSource provider
         tableView.dataSource = self
@@ -41,7 +40,7 @@ class CoursesViewController: UIViewController {
 // - https://developer.apple.com/documentation/uikit/filling-a-table-with-data
 // - https://developer.apple.com/documentation/uikit/uitableviewdatasource
 extension CoursesViewController: UITableViewDataSource {
-    // Provice number of rows and (optionally) sections
+    // Provide number of rows and (optionally) sections
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         return courses.count;
     }
